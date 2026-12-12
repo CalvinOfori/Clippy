@@ -43,7 +43,7 @@ from strands import Agent, tool
 # CONFIG
 # ---------------------------------------------------------------------
 NIM_BASE_URL = "https://integrate.api.nvidia.com/v1"
-NVIDIA_API_KEY ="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"
+NVIDIA_API_KEY =""
 VISION_MODEL_ID = os.environ.get("VISION_MODEL_ID", "meta/llama-3.2-90b-vision-instruct")
 TEXT_MODEL_ID = os.environ.get("TEXT_MODEL_ID", "")  # only used when ORCHESTRATOR=nim
 ORCHESTRATOR = os.environ.get("ORCHESTRATOR", "bedrock").lower()
